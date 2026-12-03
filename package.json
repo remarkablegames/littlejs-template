@@ -14,7 +14,7 @@
     "start": "vite --open"
   },
   "dependencies": {
-    "littlejsengine": "1.31.0"
+    "littlejsengine": "1.31.2"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
